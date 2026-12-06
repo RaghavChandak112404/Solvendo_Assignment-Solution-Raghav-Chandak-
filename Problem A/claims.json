@@ -1,0 +1,6 @@
+{
+  "expected_precision": 0.9934,
+  "expected_recall": 0.9451,
+  "expected_f1": 0.9687,
+  "how_you_measured": "We partitioned the 2,500 unique A-record IDs in sample_key.csv deterministically by MD5 hash into a 1,536-ID development set (with all matching B pairs for each A-record ID kept in the same partition to prevent leakage) and an independent 964-ID held-out validation set. Using fixed manually chosen field weights and rules refined solely on the development set, we selected the 0.75 decision threshold on the development set and then evaluated exact (a_record_id, b_record_id) pairs on the held-out set (preserving multi-match records and counting predictions on unmatched A records as false positives), achieving Precision=0.9934, Recall=0.9451, F1=0.9687 (separate 5-fold grouped cross-validation across all 2,500 IDs achieved out-of-fold P=0.9962, R=0.9448, F1=0.9698, with 96.54% candidate recall). Because sample_key.csv labels only 2,500 of 50,000 A records (~5%) and ~3.5% of positive pairs involve full company rebrands or missing names without corroborating registry reference, address, or exact date overlap, performance on the hidden evaluation dataset may differ if its noise or missingness distribution differs."
+}

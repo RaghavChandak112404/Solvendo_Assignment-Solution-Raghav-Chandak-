@@ -1,0 +1,5 @@
+{
+  "expected_correct": 28,
+  "expected_brier": 0.13,
+  "how_you_measured": "Because the evaluator's answer key is unavailable, actual scores are unknown; we estimated both values analytically from our per-claim calibrated probabilities across all 30 claims as of 2026-12-04. Summing the 30 assigned confidences gives an expected 27.78 correct verdicts out of 30 (rounded to 28), and applying the assignment's three-class Brier rule — placing confidence c on the chosen verdict and (1 - c)/2 on each of the other two verdicts, giving expected Brier loss c * 1.5 * (1 - c)^2 + (1 - c) * (3 * c^2 + 1) / 2 per claim — yields an average expected Brier score of 0.1301 (0.13), reflecting conservative downward calibration for the search-summary-only access limitation and substantive uncertainty on c-09, c-18, and c-29."
+}
