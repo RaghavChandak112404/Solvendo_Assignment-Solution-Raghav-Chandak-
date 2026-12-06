@@ -7,6 +7,7 @@ Solutions for **Problem A (The Reconciler)** and **Problem B (The Verifier)** fr
 ```text
 .
 ├── Solvendo Internship 2026 - Two Problems.pdf
+├── Prompt_history.pdf
 ├── Problem A/
 │   ├── main.py              # Pure Python 3 standard-library entity resolution pipeline
 │   ├── run.sh               # Single-core Linux execution wrapper
